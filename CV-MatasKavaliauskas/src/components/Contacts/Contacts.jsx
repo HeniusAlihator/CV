@@ -8,7 +8,6 @@ function Contacts() {
         <h1>Kontaktai:</h1>
         <div className="text">
           <p className="text">Elektroninis paštas - matas.kavaliaukas@gmail.com</p>
-          <p className="text">Numeris - 064739018</p>
         </div>
       </div>
     </>

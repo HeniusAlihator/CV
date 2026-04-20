@@ -1,0 +1,26 @@
+.About {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.text {
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.image {
+  width: 100%;
+  max-width: 400px;
+  margin: 10px;
+  border-radius: 10px;
+}
+.image-grid {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.image:hover {
+  transform: scale(1.08);
+}

@@ -1,0 +1,9 @@
+.text {
+  display: block;
+  text-align: center;
+  margin: 10px auto;
+  max-width: 700px;
+  line-height: 1.6;
+  color: #e2e8f0;
+  visibility: visible;
+}

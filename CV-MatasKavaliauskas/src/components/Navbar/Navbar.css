@@ -1,0 +1,14 @@
+.nav-body {
+  background-color: #020617;
+  padding: 15px;
+}
+
+.nav-body a {
+  color: white;
+  margin-right: 15px;
+  font-weight: bold;
+}
+
+.nav-body a:hover {
+  color: #22c55e;
+}
